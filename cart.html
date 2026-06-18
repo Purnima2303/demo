@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage ShopLoop cart items, quantities, discounts, tax, shipping, checkout, and recommendations.">
+  <title>Cart | ShopLoop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header compact">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">SL</span><span>ShopLoop</span></a>
+      <form class="search-shell" role="search"><select aria-label="Search category"><option>All</option></select><input class="site-search" type="search" placeholder="Search products" aria-label="Search products"><button type="submit">Search</button></form>
+      <nav class="account-nav"><a href="feedback.html"><span>Hello</span><strong>Account</strong></a><a href="bestsellers.html"><span>Top</span><strong>Orders</strong></a><a class="cart-link" href="cart.html"><span class="cart-count">3</span><strong>Cart</strong></a></nav>
+    </div>
+    <nav class="category-nav"><a href="index.html">Home</a><a href="coupons.html">Coupons</a><a href="bestsellers.html">Best Sellers</a><a href="cart.html">Cart</a><a href="feedback.html">Feedback</a></nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Shopping cart</p>
+      <h1>Review your items</h1>
+      <p>Update quantities, save items for later, and continue to checkout.</p>
+    </section>
+    <section class="cart-layout section">
+      <div class="cart-items">
+        <article class="cart-item" data-price="5499">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=240&q=80" alt="Headphones" loading="lazy">
+          <div><h2>Wireless Noise Cancelling Headphones</h2><p>Unit price: ₹5,499</p><div class="cart-actions"><label>Qty <input class="qty-input" type="number" min="1" value="1"></label><button class="ghost remove-item">Remove</button><button class="ghost">Save for Later</button></div></div>
+        </article>
+        <article class="cart-item" data-price="2199">
+          <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=240&q=80" alt="Keyboard" loading="lazy">
+          <div><h2>Mechanical Gaming Keyboard</h2><p>Unit price: ₹2,199</p><div class="cart-actions"><label>Qty <input class="qty-input" type="number" min="1" value="1"></label><button class="ghost remove-item">Remove</button><button class="ghost">Save for Later</button></div></div>
+        </article>
+        <article class="cart-item" data-price="1399">
+          <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=240&q=80" alt="Bedsheet set" loading="lazy">
+          <div><h2>CloudSoft Bedsheet Set</h2><p>Unit price: ₹1,399</p><div class="cart-actions"><label>Qty <input class="qty-input" type="number" min="1" value="1"></label><button class="ghost remove-item">Remove</button><button class="ghost">Save for Later</button></div></div>
+        </article>
+      </div>
+      <aside class="summary-card">
+        <h2>Order Summary</h2>
+        <p><span>Subtotal</span><strong data-subtotal>₹9,097</strong></p>
+        <p><span>Discounts</span><strong data-discount>-₹910</strong></p>
+        <p><span>Tax</span><strong data-tax>₹491</strong></p>
+        <p><span>Shipping</span><strong>Free</strong></p>
+        <p class="total"><span>Total</span><strong data-total>₹8,678</strong></p>
+        <button class="btn primary checkout-btn">Proceed to Checkout</button>
+        <a class="btn outline" href="index.html">Continue Shopping</a>
+      </aside>
+    </section>
+    <section class="section light-section">
+      <div class="section-heading"><h2>Recommended Products</h2><span>Frequently bought together</span></div>
+      <div class="deal-carousel">
+        <article class="deal-card"><strong>Accessory</strong><span>Laptop Stand</span><b>₹1,099</b></article>
+        <article class="deal-card"><strong>Home</strong><span>LED Desk Lamp</span><b>₹1,149</b></article>
+        <article class="deal-card"><strong>Audio</strong><span>Bluetooth Speaker</span><b>₹2,049</b></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer mini"><p>© 2026 ShopLoop. Demo marketplace experience.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

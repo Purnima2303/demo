@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chapter & Co. is a modern online bookstore for bestsellers, classics, new releases, authors, recommendations, and reader-only offers.">
+  <title>Chapter & Co. | Discover Your Next Favorite Book</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bookstore">
+  <header class="book-header">
+    <nav class="book-nav" aria-label="Main navigation">
+      <a class="book-logo" href="index.html" aria-label="Chapter and Co home">
+        <span>CC</span>
+        <strong>Chapter & Co.</strong>
+      </a>
+      <form class="book-search" role="search">
+        <select aria-label="Search type">
+          <option>Title</option>
+          <option>Author</option>
+          <option>Genre</option>
+        </select>
+        <input id="bookSearch" type="search" placeholder="Search by title, author, or genre" aria-label="Search books" autocomplete="off">
+        <button type="submit">Search</button>
+        <div class="suggestions" id="suggestions" aria-label="Search suggestions"></div>
+      </form>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+        <a href="#cart" class="cart-pill">Cart <span class="cart-count">0</span></a>
+        <a href="#account">Account</a>
+      </div>
+    </nav>
+    <div class="link-row" aria-label="Bookstore sections">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#bestsellers">Best Sellers</a>
+      <a href="#new">New Releases</a>
+      <a href="#authors">Authors</a>
+      <a href="#reviews">Reviews</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="book-hero">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1800&q=80" alt="Shelves of warm bookstore books" loading="eager">
+      <div class="hero-copy">
+        <p class="kicker">Independent bookstore experience</p>
+        <h1>Discover Your Next Favorite Book</h1>
+        <p>Explore thousands of bestselling books, timeless classics, and exciting new releases.</p>
+        <div class="hero-buttons">
+          <a class="book-btn primary" href="#bestsellers">Shop Books</a>
+          <a class="book-btn soft" href="#recommendations">Best Sellers</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="book-section" id="categories">
+      <div class="section-title">
+        <div>
+          <p class="kicker">Browse shelves</p>
+          <h2>Featured Categories</h2>
+        </div>
+        <a href="#bestsellers">See popular books</a>
+      </div>
+      <div class="category-shelf">
+        <article><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=420&q=80" alt="Fiction books" loading="lazy"><h3>Fiction</h3><p>12,840 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=420&q=80" alt="Non-fiction books" loading="lazy"><h3>Non-Fiction</h3><p>8,210 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=420&q=80" alt="Mystery books" loading="lazy"><h3>Mystery</h3><p>4,906 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=420&q=80" alt="Romance books" loading="lazy"><h3>Romance</h3><p>5,672 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=420&q=80" alt="Science fiction scene" loading="lazy"><h3>Science Fiction</h3><p>3,318 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=420&q=80" alt="Fantasy books" loading="lazy"><h3>Fantasy</h3><p>6,044 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=420&q=80" alt="Self-help notebook" loading="lazy"><h3>Self-Help</h3><p>2,977 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=420&q=80" alt="Business desk" loading="lazy"><h3>Business</h3><p>3,762 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=420&q=80" alt="Children reading" loading="lazy"><h3>Children's Books</h3><p>7,105 books</p><button>Explore</button></article>
+        <article><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=420&q=80" alt="Academic library" loading="lazy"><h3>Academic Books</h3><p>9,430 books</p><button>Explore</button></article>
+      </div>
+    </section>
+
+    <section class="book-section warm" id="bestsellers">
+      <div class="section-title">
+        <div>
+          <p class="kicker">Reader favorites</p>
+          <h2>Best Sellers</h2>
+        </div>
+        <span>Updated hourly</span>
+      </div>
+      <div class="book-grid" data-book-scope>
+        <article class="book-card" data-title="The Midnight Archive Eliza Hart Fantasy">
+          <span class="sale">25% off</span>
+          <button class="wish" type="button" aria-label="Add The Midnight Archive to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=420&q=80" alt="The Midnight Archive book cover" loading="lazy">
+          <h3>The Midnight Archive</h3>
+          <p class="author">Eliza Hart</p>
+          <div class="stars">★★★★★ <span>4.8</span></div>
+          <p class="desc">A luminous fantasy about forgotten libraries, secret maps, and dangerous promises.</p>
+          <strong class="book-price">₹499 <del>₹665</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+        <article class="book-card" data-title="Atomic Habits James Clear Self-Help">
+          <span class="sale">18% off</span>
+          <button class="wish" type="button" aria-label="Add Atomic Habits to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=420&q=80" alt="Self-help book cover" loading="lazy">
+          <h3>Atomic Habits</h3>
+          <p class="author">James Clear</p>
+          <div class="stars">★★★★★ <span>4.9</span></div>
+          <p class="desc">Practical systems for tiny improvements, stronger routines, and durable change.</p>
+          <strong class="book-price">₹579 <del>₹699</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+        <article class="book-card" data-title="The Silent Witness Mira Rao Mystery">
+          <span class="sale">30% off</span>
+          <button class="wish" type="button" aria-label="Add The Silent Witness to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1511108690759-009324a90311?auto=format&fit=crop&w=420&q=80" alt="Mystery book cover" loading="lazy">
+          <h3>The Silent Witness</h3>
+          <p class="author">Mira Rao</p>
+          <div class="stars">★★★★☆ <span>4.5</span></div>
+          <p class="desc">A tense courtroom mystery where every clue rewrites the truth.</p>
+          <strong class="book-price">₹349 <del>₹499</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+        <article class="book-card" data-title="Deep Work Cal Newport Business">
+          <span class="sale">15% off</span>
+          <button class="wish" type="button" aria-label="Add Deep Work to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=420&q=80" alt="Business book on desk" loading="lazy">
+          <h3>Deep Work</h3>
+          <p class="author">Cal Newport</p>
+          <div class="stars">★★★★★ <span>4.7</span></div>
+          <p class="desc">A focused guide to doing meaningful work in a distracted world.</p>
+          <strong class="book-price">₹469 <del>₹550</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+        <article class="book-card" data-title="Starlit Engines Owen Vale Science Fiction">
+          <span class="sale">22% off</span>
+          <button class="wish" type="button" aria-label="Add Starlit Engines to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?auto=format&fit=crop&w=420&q=80" alt="Science fiction book cover" loading="lazy">
+          <h3>Starlit Engines</h3>
+          <p class="author">Owen Vale</p>
+          <div class="stars">★★★★☆ <span>4.4</span></div>
+          <p class="desc">A starship crew races across collapsing worlds to save a vanished civilization.</p>
+          <strong class="book-price">₹429 <del>₹550</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+        <article class="book-card" data-title="Letters From June Amara West Romance">
+          <span class="sale">20% off</span>
+          <button class="wish" type="button" aria-label="Add Letters From June to wishlist">♡</button>
+          <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=420&q=80" alt="Romance book cover" loading="lazy">
+          <h3>Letters From June</h3>
+          <p class="author">Amara West</p>
+          <div class="stars">★★★★☆ <span>4.6</span></div>
+          <p class="desc">A tender romance built from handwritten letters and second chances.</p>
+          <strong class="book-price">₹399 <del>₹499</del></strong>
+          <button class="add-cart">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="book-section split" id="new">
+      <div>
+        <p class="kicker">Fresh arrivals</p>
+        <h2>New Releases</h2>
+        <p>Newly published books with previews, author notes, and launch-week pricing.</p>
+      </div>
+      <div class="release-list">
+        <article><img src="https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?auto=format&fit=crop&w=320&q=80" alt="New release cover" loading="lazy"><div><time datetime="2026-06-14">14 Jun 2026</time><h3>Paper Cities</h3><p>By Nisha Sen, essayist and urban storyteller.</p><button>Preview</button><button>Buy Now</button></div></article>
+        <article><img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=320&q=80" alt="New literary release cover" loading="lazy"><div><time datetime="2026-06-10">10 Jun 2026</time><h3>The Orchard Code</h3><p>By Leo Marr, bestselling techno-thriller author.</p><button>Preview</button><button>Buy Now</button></div></article>
+        <article><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=320&q=80" alt="New children's release cover" loading="lazy"><div><time datetime="2026-06-02">02 Jun 2026</time><h3>Moonlight for Mina</h3><p>By Sara Bell, award-winning children's author.</p><button>Preview</button><button>Buy Now</button></div></article>
+      </div>
+    </section>
+
+    <section class="book-section" id="authors">
+      <div class="section-title">
+        <div>
+          <p class="kicker">Meet the voices</p>
+          <h2>Featured Authors</h2>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80" alt="Author Eliza Hart" loading="lazy"><h3>Eliza Hart</h3><p>Writes atmospheric fantasy about hidden histories and impossible libraries.</p><strong>Popular: The Midnight Archive, Glass Kingdom</strong><button>View Profile</button></article>
+        <article><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80" alt="Author Leo Marr" loading="lazy"><h3>Leo Marr</h3><p>Blends sharp technology plots with fast-paced, character-driven suspense.</p><strong>Popular: The Orchard Code, Signal Rain</strong><button>View Profile</button></article>
+        <article><img src="https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?auto=format&fit=crop&w=240&q=80" alt="Author Amara West" loading="lazy"><h3>Amara West</h3><p>Known for warm romances, nuanced friendships, and memorable final chapters.</p><strong>Popular: Letters From June, Harbor Light</strong><button>View Profile</button></article>
+      </div>
+    </section>
+
+    <section class="book-section recommendations" id="recommendations">
+      <div class="section-title">
+        <div>
+          <p class="kicker">Personalized shelves</p>
+          <h2>Recommended Books</h2>
+        </div>
+      </div>
+      <div class="rec-grid">
+        <article><span>Because you liked Fantasy</span><h3>The Glass Kingdom</h3><p>Magic, politics, and a map that changes every dawn.</p></article>
+        <article><span>Trending Among Young Readers</span><h3>Moonlight for Mina</h3><p>A bright adventure for curious middle-grade readers.</p></article>
+        <article><span>Popular This Month</span><h3>Deep Work</h3><p>Reader-loved strategies for concentration and craft.</p></article>
+        <article><span>Staff Picks</span><h3>Paper Cities</h3><p>Elegant essays for anyone who loves cities and memory.</p></article>
+      </div>
+    </section>
+
+    <section class="book-section offers">
+      <div>
+        <p class="kicker">Limited-time offers</p>
+        <h2>Weekend Reading Sale</h2>
+        <p>Buy 2 Get 1 Free, student discounts, and premium member benefits end soon.</p>
+      </div>
+      <div class="offer-panel">
+        <div class="timer" data-book-countdown>
+          <span><b data-hours>00</b>Hours</span>
+          <span><b data-minutes>00</b>Minutes</span>
+          <span><b data-seconds>00</b>Seconds</span>
+        </div>
+        <ul>
+          <li>Buy 2 Get 1 Free on selected fiction</li>
+          <li>Weekend Reading Sale up to 35% off</li>
+          <li>Student discounts on academic titles</li>
+          <li>Premium members get free priority shipping</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="book-section" id="reviews">
+      <div class="section-title">
+        <div>
+          <p class="kicker">Reader proof</p>
+          <h2>Customer Reviews</h2>
+        </div>
+      </div>
+      <div class="review-grid">
+        <article><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=160&q=80" alt="Reviewer Maya" loading="lazy"><div class="stars">★★★★★</div><p>"Beautiful browsing experience and the recommendations felt surprisingly thoughtful."</p><strong>Maya bought The Midnight Archive</strong></article>
+        <article><img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=160&q=80" alt="Reviewer Rohan" loading="lazy"><div class="stars">★★★★★</div><p>"The search suggestions helped me find books by genre and author in seconds."</p><strong>Rohan bought Deep Work</strong></article>
+        <article><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=160&q=80" alt="Reviewer Isha" loading="lazy"><div class="stars">★★★★☆</div><p>"Warm, fast, and easy to use on mobile. I love the new release shelf."</p><strong>Isha bought Letters From June</strong></article>
+      </div>
+    </section>
+
+    <section class="newsletter-book">
+      <div>
+        <h2>Join Our Reading Community</h2>
+        <p>Get reading tips, new release alerts, and exclusive discounts every week.</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Email address" aria-label="Email address" required>
+        <button class="book-btn primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="book-footer">
+    <div>
+      <h2>Chapter & Co.</h2>
+      <p>Curated books, thoughtful recommendations, and reader-friendly shopping.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#categories">About Us</a>
+      <a href="#reviews">Contact</a>
+      <a href="#new">FAQs</a>
+      <a href="#bestsellers">Shipping Information</a>
+      <a href="#home">Return Policy</a>
+      <a href="#home">Privacy Policy</a>
+    </div>
+    <div>
+      <h3>Social Media</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

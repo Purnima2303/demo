@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Active ShopLoop coupons, flash sale offers, category filters, and limited-time savings.">
+  <title>Coupons | ShopLoop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header compact">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">SL</span><span>ShopLoop</span></a>
+      <form class="search-shell" role="search"><select aria-label="Search category"><option>All</option></select><input class="site-search" type="search" placeholder="Search coupons" aria-label="Search coupons"><button type="submit">Search</button></form>
+      <nav class="account-nav"><a href="feedback.html"><span>Hello</span><strong>Account</strong></a><a href="bestsellers.html"><span>Top</span><strong>Orders</strong></a><a class="cart-link" href="cart.html"><span class="cart-count">3</span><strong>Cart</strong></a></nav>
+    </div>
+    <nav class="category-nav"><a href="index.html">Home</a><a href="coupons.html">Coupons</a><a href="bestsellers.html">Best Sellers</a><a href="cart.html">Cart</a><a href="feedback.html">Feedback</a></nav>
+  </header>
+  <main>
+    <section class="page-hero coupon-hero">
+      <p class="eyebrow">Active offers</p>
+      <h1>Coupons and limited-time savings</h1>
+      <p>Copy a code, apply it at checkout, and keep an eye on the flash timer.</p>
+      <div class="countdown" data-countdown>
+        <span><b data-days>00</b>Days</span>
+        <span><b data-hours>00</b>Hours</span>
+        <span><b data-minutes>00</b>Minutes</span>
+        <span><b data-seconds>00</b>Seconds</span>
+      </div>
+    </section>
+    <section class="section">
+      <div class="filter-bar" aria-label="Coupon filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="featured">Featured</button>
+        <button class="filter-btn" data-filter="electronics">Electronics</button>
+        <button class="filter-btn" data-filter="fashion">Fashion</button>
+        <button class="filter-btn" data-filter="flash">Flash Sale</button>
+      </div>
+      <div class="coupon-grid" data-filter-scope>
+        <article class="coupon-card" data-category="featured flash">
+          <span>Featured Coupon</span><h2>SAVE20</h2><p>20% OFF on eligible marketplace products.</p><small>Expires: 30 June 2026</small><button class="copy-code" data-code="SAVE20">Copy Coupon</button>
+        </article>
+        <article class="coupon-card" data-category="featured">
+          <span>New Customer</span><h2>NEWUSER</h2><p>₹500 OFF on your first purchase above ₹2,999.</p><small>Expires: 15 July 2026</small><button class="copy-code" data-code="NEWUSER">Copy Coupon</button>
+        </article>
+        <article class="coupon-card" data-category="electronics">
+          <span>Electronics</span><h2>ELECTRO15</h2><p>15% OFF headphones, laptops, gadgets, and accessories.</p><small>Expires: 25 June 2026</small><button class="copy-code" data-code="ELECTRO15">Copy Coupon</button>
+        </article>
+        <article class="coupon-card" data-category="fashion flash">
+          <span>Limited-Time Offer</span><h2>FASHION25</h2><p>25% OFF apparel, shoes, bags, and accessories.</p><small>Expires: 22 June 2026</small><button class="copy-code" data-code="FASHION25">Copy Coupon</button>
+        </article>
+        <article class="coupon-card" data-category="flash">
+          <span>Flash Sale</span><h2>FAST10</h2><p>Extra 10% OFF for the next checkout window.</p><small>Expires: Today</small><button class="copy-code" data-code="FAST10">Copy Coupon</button>
+        </article>
+        <article class="coupon-card" data-category="featured">
+          <span>Weekend</span><h2>HOME12</h2><p>12% OFF home, kitchen, decor, and cleaning essentials.</p><small>Expires: 05 July 2026</small><button class="copy-code" data-code="HOME12">Copy Coupon</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer mini"><p>© 2026 ShopLoop. Demo marketplace experience.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

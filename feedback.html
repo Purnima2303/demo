@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Share ShopLoop feedback, rate orders, track satisfaction, and read recent customer reviews.">
+  <title>Feedback | ShopLoop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header compact">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">SL</span><span>ShopLoop</span></a>
+      <form class="search-shell" role="search"><select aria-label="Search category"><option>All</option></select><input class="site-search" type="search" placeholder="Search help and orders" aria-label="Search"><button type="submit">Search</button></form>
+      <nav class="account-nav"><a href="feedback.html"><span>Hello</span><strong>Account</strong></a><a href="bestsellers.html"><span>Top</span><strong>Orders</strong></a><a class="cart-link" href="cart.html"><span class="cart-count">3</span><strong>Cart</strong></a></nav>
+    </div>
+    <nav class="category-nav"><a href="index.html">Home</a><a href="coupons.html">Coupons</a><a href="bestsellers.html">Best Sellers</a><a href="cart.html">Cart</a><a href="feedback.html">Feedback</a></nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Customer voice</p>
+      <h1>Tell us how your experience went</h1>
+      <p>Your review helps improve product quality, delivery, service, and the shopping experience.</p>
+    </section>
+    <section class="feedback-layout section">
+      <form class="feedback-form">
+        <div class="form-grid">
+          <label>Full Name<input required type="text" placeholder="Your name"></label>
+          <label>Email<input required type="email" placeholder="you@example.com"></label>
+          <label>Order Number<input type="text" placeholder="SL-2026-0001"></label>
+          <label>Feedback Category<select required><option>Product Quality</option><option>Delivery</option><option>Customer Service</option><option>Website Experience</option><option>Other</option></select></label>
+        </div>
+        <fieldset class="star-input">
+          <legend>Rating</legend>
+          <button type="button" data-star="1">★</button><button type="button" data-star="2">★</button><button type="button" data-star="3">★</button><button type="button" data-star="4">★</button><button type="button" data-star="5">★</button>
+          <input type="hidden" name="rating" value="5">
+        </fieldset>
+        <label>Detailed Feedback<textarea maxlength="500" required placeholder="Share details about your experience"></textarea></label>
+        <div class="form-footer"><span><b data-char-count>0</b>/500 characters</span><button class="btn primary" type="submit">Submit Feedback</button></div>
+        <p class="success-message" role="status" hidden>Thank you. Your feedback has been submitted successfully.</p>
+      </form>
+      <aside class="dashboard">
+        <h2>Customer Satisfaction</h2>
+        <div class="metric"><strong>4.7</strong><span>Average Rating</span></div>
+        <div class="metric"><strong>18,420</strong><span>Total Reviews</span></div>
+        <div class="metric"><strong>94%</strong><span>Satisfaction</span></div>
+      </aside>
+    </section>
+    <section class="section light-section">
+      <div class="section-heading"><h2>Recent Feedback</h2><span>Latest customer notes</span></div>
+      <div class="testimonial-grid">
+        <article class="testimonial"><p>"Delivery arrived one day early and the packaging was excellent."</p><strong>Meera K.</strong></article>
+        <article class="testimonial"><p>"The return flow was simple and support replied within minutes."</p><strong>Arjun P.</strong></article>
+        <article class="testimonial"><p>"Filters helped me compare products quickly on mobile."</p><strong>Tara V.</strong></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer mini"><p>© 2026 ShopLoop. Demo marketplace experience.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

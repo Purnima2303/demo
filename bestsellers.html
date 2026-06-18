@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Top-selling ShopLoop products with category filters, sorting controls, ratings, and bestseller badges.">
+  <title>Best Sellers | ShopLoop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header compact">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">SL</span><span>ShopLoop</span></a>
+      <form class="search-shell" role="search"><select aria-label="Search category"><option>All</option></select><input class="site-search" type="search" placeholder="Search best sellers" aria-label="Search best sellers"><button type="submit">Search</button></form>
+      <nav class="account-nav"><a href="feedback.html"><span>Hello</span><strong>Account</strong></a><a href="bestsellers.html"><span>Top</span><strong>Orders</strong></a><a class="cart-link" href="cart.html"><span class="cart-count">3</span><strong>Cart</strong></a></nav>
+    </div>
+    <nav class="category-nav"><a href="index.html">Home</a><a href="coupons.html">Coupons</a><a href="bestsellers.html">Best Sellers</a><a href="cart.html">Cart</a><a href="feedback.html">Feedback</a></nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Top 100 layout</p>
+      <h1>Best sellers customers keep buying</h1>
+      <p>Filter by category, sort by price, rating, popularity, or new arrivals.</p>
+    </section>
+    <section class="shop-layout section">
+      <aside class="sidebar" aria-label="Product filters">
+        <h2>Filters</h2>
+        <label>Price Range<input type="range" min="500" max="50000" value="12000"></label>
+        <label>Brand<select><option>All Brands</option><option>Nova</option><option>UrbanPeak</option><option>HomeNest</option></select></label>
+        <label>Rating<select><option>4 stars & up</option><option>3 stars & up</option><option>5 stars only</option></select></label>
+        <label>Category<select><option>All Categories</option><option>Electronics</option><option>Fashion</option><option>Home</option></select></label>
+      </aside>
+      <div class="shop-main">
+        <div class="toolbar">
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="electronics">Electronics</button>
+            <button class="filter-btn" data-filter="fashion">Fashion</button>
+            <button class="filter-btn" data-filter="home">Home</button>
+            <button class="filter-btn" data-filter="books">Books</button>
+          </div>
+          <label>Sort By <select class="sort-select"><option>Popularity</option><option>Price</option><option>Rating</option><option>New Arrivals</option></select></label>
+        </div>
+        <div class="product-grid dense" data-filter-scope data-search-scope>
+          <article class="product-card" data-category="electronics" data-name="NovaBook Air Laptop electronics"><span class="badge">#1 Bestseller</span><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Laptop" loading="lazy"><h3>NovaBook Air Laptop</h3><div class="rating">★★★★★ <span>4.8 (8,921)</span></div><p class="price">₹49,999</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="electronics" data-name="BassPro Wireless Earbuds electronics"><span class="badge">Bestseller</span><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80" alt="Earbuds" loading="lazy"><h3>BassPro Wireless Earbuds</h3><div class="rating">★★★★☆ <span>4.5 (6,307)</span></div><p class="price">₹2,499</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="fashion" data-name="UrbanPeak Sneakers fashion"><span class="badge">Bestseller</span><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=80" alt="Sneakers" loading="lazy"><h3>UrbanPeak Sneakers</h3><div class="rating">★★★★☆ <span>4.4 (4,812)</span></div><p class="price">₹2,199</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="home" data-name="HomeNest Air Fryer home"><span class="badge">Bestseller</span><img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=500&q=80" alt="Kitchen appliance" loading="lazy"><h3>HomeNest Air Fryer</h3><div class="rating">★★★★★ <span>4.7 (3,219)</span></div><p class="price">₹4,299</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="books" data-name="The Practical Startup Guide books"><span class="badge">Bestseller</span><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80" alt="Books" loading="lazy"><h3>The Practical Startup Guide</h3><div class="rating">★★★★★ <span>4.9 (9,440)</span></div><p class="price">₹549</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="electronics" data-name="UltraView Tablet electronics"><span class="badge">New Arrival</span><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=500&q=80" alt="Tablet" loading="lazy"><h3>UltraView Tablet</h3><div class="rating">★★★★☆ <span>4.3 (1,120)</span></div><p class="price">₹18,999</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="home" data-name="CloudSoft Bedsheet Set home"><span class="badge">Bestseller</span><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=500&q=80" alt="Bedroom" loading="lazy"><h3>CloudSoft Bedsheet Set</h3><div class="rating">★★★★☆ <span>4.6 (2,664)</span></div><p class="price">₹1,399</p><button class="add-cart">Add to Cart</button></article>
+          <article class="product-card" data-category="fashion" data-name="Classic Denim Jacket fashion"><span class="badge">Popular</span><img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=500&q=80" alt="Denim jacket" loading="lazy"><h3>Classic Denim Jacket</h3><div class="rating">★★★★☆ <span>4.2 (981)</span></div><p class="price">₹1,899</p><button class="add-cart">Add to Cart</button></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer mini"><p>© 2026 ShopLoop. Demo marketplace experience.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
